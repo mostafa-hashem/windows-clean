@@ -1,6 +1,6 @@
 [package]
 name = "windows-clean"
-version = "0.3.0"
+version = "0.0.1"
 edition = "2024"
 rust-version = "1.90"
 description = "A native Windows uninstaller with opt-in leftover cleanup"

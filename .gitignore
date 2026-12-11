@@ -1,0 +1,36 @@
+# Rust / Cargo build outputs
+/target/
+**/*.rs.bk
+
+# Windows build & debug artifacts outside target/
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb
+*.res
+*.log
+
+# Windows Explorer & OS files
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+*.lnk
+
+# IDE / Editor local state
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# Local environment, temp, and registry backups
+.env
+.env.*
+*.tmp
+*.reg
